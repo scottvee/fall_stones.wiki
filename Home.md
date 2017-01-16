@@ -8,6 +8,8 @@ The falling ice and falling snow spawn above ground, making those ice spires and
 
 Falling dirt spawns above and below ground.  Normal clay and falling clay spawn in caves.
 
+These blocks all drop their usual drops, though falling cobble drops gravel.  On the plus side, falling stone and falling stonebrick both drop stone, like hitting stone with a silk touch tool.  I thought that would be a nice bonus for all this added peril.
+
 I like my world like this.  Tunneling is not such a dull task now, since there is a lot more variety of what I might find, and some patches of dirt or stone are just as hard to clear away as gravel.  A lot more chances to get buried alive.  Watch your head!
 
 
